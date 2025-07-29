@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nellakki Resto & Cafe</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    .hidden {
+      display: none;
+    }
+    .view-all-button {
+      padding: 8px 16px;
+      background-color: #8B4513;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .menu-list {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://i.postimg.cc/NMtLN0Lv/logo.png" alt="Nellakki Logo" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#contact">Hello!</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Nellakki Resto & Cafe</h1>
+      <p>Where flavours meet comfort</p>
+
+      <!-- Instagram link -->
+      <a href="https://www.instagram.com/nellakkirestocafe/" target="_blank" class="instagram-link">
+        <img src="https://cdn-icons-png.flaticon.com/24/174/174855.png" alt="Instagram Logo" />
+        @nellakkirestocafe
+      </a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      Nellakki Resto & Cafe<br>
+      Restaurant<br>
+      Escape into flavors! 🍃☕ Relish good food, freshly brewed coffee & nature’s charm at our Coorg Resto‑cafe.
+    </p>
+  </section>
+
+  <h3 class="menu-category">🍛 Traditional Kodava Dishes</h3>
+  <div class="menu-list" id="kodava-menu">
+    <div class="menu-item"><h4>Pandi Curry (Pork Curry)</h4><p>₹ 280</p></div>
+    <div class="menu-item"><h4>Akki Otti with Baimbale Curry</h4><p>₹ 180</p></div>
+    <div class="menu-item"><h4>Koli Barthad (Chicken Fry)</h4><p>₹ 240</p></div>
+    <div class="menu-item"><h4>Kadambuttu with Chicken Curry</h4><p>₹ 260</p></div>
+    <div class="menu-item hidden"><h4>Noolputtu with Coconut Curry</h4><p>₹ 200</p></div>
+  </div>
+  <div style="text-align: center;">
+    <a href="kodava-menu.html" class="view-all-button">View Full Kodava Menu</a>
+  </div>
+
+  <h3 class="menu-category">☕ Cafe Snacks & Drinks</h3>
+  <div class="menu-list" id="cafe-menu">
+    <div class="menu-item"><h4>Filter Coffee</h4><p>₹ 40</p></div>
+    <div class="menu-item"><h4>Honey Lemon Tea</h4><p>₹ 45</p></div>
+    <div class="menu-item"><h4>Masala Sandwich</h4><p>₹ 60</p></div>
+    <div class="menu-item"><h4>Chilli Cheese Toast</h4><p>₹ 70</p></div>
+    <div class="menu-item hidden"><h4>Cold Coffee with Ice Cream</h4><p>₹ 90</p></div>
+  </div>
+  <div style="text-align: center;">
+    <a href="cafe-menu.html" class="view-all-button">View Full Cafe Menu</a>
+  </div>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Nellakki Resto & Cafe</p>
+  </footer>
+
+  <script>
+    function showAll(menuId, button) {
+      const menu = document.getElementById(menuId);
+      const hiddenItems = menu.querySelectorAll('.hidden');
+      hiddenItems.forEach(item => item.classList.remove('hidden'));
+      button.style.display = 'none';
+    }
+  </script>
+</body>
+</html>

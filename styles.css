@@ -1,0 +1,218 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+background-color: #f5f0ea;
+color: #333;
+
+  line-height: 1.6;
+}
+
+header {
+  background-color: #b44c3e;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 60px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #e63946;
+}
+
+.hero {
+  background: linear-gradient(to right, #000000, #111);
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  color: #e63946;
+}
+
+.hero-content p {
+  font-style: italic;
+  margin-top: 1rem;
+  color: #ccc;
+}
+
+.about, .menu, .contact {
+  padding: 1rem 1rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.menu-item {
+  background-color: #ffffff;
+color: #333;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 5px solid #e63946;
+}
+
+.menu-item h3 {
+  color: #fff;
+}
+
+.menu-item p {
+  color: #ccc;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input, textarea {
+  padding: 1rem;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  padding: 1rem;
+  background-color: #e63946;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #d62828;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #b44c3e;
+color: #f5f0ea;
+
+}
+.menu-category {
+  color: #e63946;
+  margin-top: 2rem;
+  font-size: 1.4rem;
+  border-bottom: 2px solid #e63946;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+.instagram-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 1rem;
+  color: #b44c3e;
+  text-decoration: none;
+  font-weight: bold;
+}
+.instagram-link img {
+  margin-right: 0.5rem;
+}
+.instagram-link:hover {
+  opacity: 0.8;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nellakki Resto & Cafe</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://i.postimg.cc/NMtLN0Lv/logo.png" alt="Nellakki Logo" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#contact">Hello!</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Nellakki Resto & Cafe</h1>
+      <p>Where flavours meet comfort</p>
+
+      <!-- Instagram link -->
+      <a href="https://www.instagram.com/nellakkirestocafe/" target="_blank" class="instagram-link">
+        <img src="https://cdn-icons-png.flaticon.com/24/174/174855.png" alt="Instagram Logo" />
+        @nellakkirestocafe
+      </a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      Nellakki Resto & Cafe<br>
+      Restaurant<br>
+      Escape into flavors! 🍃☕ Relish good food, freshly brewed coffee & nature’s charm at our Coorg Resto‑cafe.
+    </p>
+  </section>
+
+  <h3 class="menu-category">🍛 Traditional Kodava Dishes</h3>
+  <div class="menu-list">
+    <div class="menu-item">
+      <h4><a href="#" style="text-decoration: none; color: inherit;">View Full Kodava Menu →</a></h4>
+    </div>
+  </div>
+
+  <h3 class="menu-category">☕ Cafe Snacks & Drinks</h3>
+  <div class="menu-list">
+    <div class="menu-item">
+      <h4><a href="#" style="text-decoration: none; color: inherit;">View Full Cafe Menu →</a></h4>
+    </div>
+  </div>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Nellakki Resto & Cafe</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
